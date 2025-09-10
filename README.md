@@ -1,5 +1,7 @@
 Recent BG Remover
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
+
 Overview
 - Gradio-based app to remove backgrounds from images and videos.
 - Uses `rembg` (U^2-Net ONNX) under the hood with optional effects.
