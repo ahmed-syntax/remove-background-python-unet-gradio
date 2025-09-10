@@ -1,0 +1,7 @@
+rembg==2.0.56
+gradio>=4.40.0
+pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0.76
+tqdm>=4.66.0
+rich>=13.7.0
