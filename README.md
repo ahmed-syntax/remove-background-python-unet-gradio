@@ -11,7 +11,6 @@ Quickstart
 - Run UI (from the `recent/` folder): `python main.py`
 - Or from parent folder: `python recent/main.py`
  
-Support
 - [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
 
 Features
