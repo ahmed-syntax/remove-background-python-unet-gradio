@@ -10,8 +10,6 @@ Quickstart
 - Install deps: `pip install -r requirements.txt`
 - Run UI (from the `recent/` folder): `python main.py`
 - Or from parent folder: `python recent/main.py`
- 
-- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
 
 Features
 - Image background removal to transparent PNG
@@ -20,6 +18,8 @@ Features
 - Video background removal (MP4) with color or image background
 - Batch image processing
 - Drag & drop, live preview, downloadable results
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
 
 Project Structure
 - `main.py` – entrypoint to launch app
