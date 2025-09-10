@@ -12,7 +12,7 @@ Quickstart
 - Or from parent folder: `python recent/main.py`
  
 Support
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
+- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
 
 Features
 - Image background removal to transparent PNG
