@@ -1,7 +1,5 @@
 Recent BG Remover
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
-
 Overview
 - Gradio-based app to remove backgrounds from images and videos.
 - Uses `rembg` (U^2-Net ONNX) under the hood with optional effects.
@@ -11,7 +9,10 @@ Quickstart
 - Python 3.9+ recommended
 - Install deps: `pip install -r requirements.txt`
 - Run UI (from the `recent/` folder): `python main.py`
-  - Or from parent folder: `python recent/main.py`
+- Or from parent folder: `python recent/main.py`
+ 
+Support
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
 
 Features
 - Image background removal to transparent PNG
