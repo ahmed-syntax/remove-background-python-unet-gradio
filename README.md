@@ -1,42 +1,26 @@
-Recent BG Remover
+# Background Remover
 
-Overview
-- Gradio-based app to remove backgrounds from images and videos.
-- Uses `rembg` (U^2-Net ONNX) under the hood with optional effects.
-- Fancy multi-tab UI with presets, color backgrounds, blur, and replacement images.
+A Python and Gradio app for removing or replacing backgrounds in images and video. It uses pretrained segmentation models through rembg and processes video frames with OpenCV.
 
-Quickstart
-- Python 3.9+ recommended
-- Install deps: `pip install -r requirements.txt`
-- Run UI (from the `recent/` folder): `python main.py`
-- Or from parent folder: `python recent/main.py`
+## Run locally
 
-Features
-- Image background removal to transparent PNG
-- Replace background with solid color or custom image
-- Edge refinement (feather) + small denoise
-- Video background removal (MP4) with color or image background
-- Batch image processing
-- Drag & drop, live preview, downloadable results
+Use Python 3.11 in a virtual environment. Open a terminal in the repository root, where `main.py` and `requirements.txt` are located.
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ahmedsyntax)
+```bash
+python -m pip install -r requirements.txt "gradio>=4.40,<6"
+python main.py
+```
 
-Project Structure
-- `main.py` – entrypoint to launch app
-- `app/gui.py` – Gradio UI and routing
-- `app/processor.py` – core image/video processing
-- `app/video.py` – video utilities and processing loop
-- `app/themes.py` – theme and style helpers
-- `app/styles.css` – extra CSS for polish
-- `assets/examples/` – sample placeholders
-- `tests/test_processor.py` – smoke test for image path in/out
-- `requirements.txt` – pinned dependencies
+Open the local URL printed in the terminal. The version constraint keeps the app on the Gradio API used by the current interface. The first use of a segmentation model may download its weights.
 
-License
-- Copyright (c) 2025 Ahmedsyntax (https://ahmedsyntax.com)
-- Licensed under the MIT License. See `LICENSE` for details.
+## What it does
 
-Notes
-- First run of `rembg` may download model weights.
-- Video processing can be slow; GPU-accelerated ONNX runtimes (like CUDA) help.
-- For highest quality humans, try model `u2net_human_seg` in Advanced settings.
+- Export an image with transparency, or use a solid color, a replacement image, or a blurred background.
+- Preview the segmentation mask, adjust its edges, and process multiple images from one tab.
+- Process MP4 video frame by frame. The video tab is experimental. Output requires an available MP4 encoder and contains no audio track.
+
+Segmentation quality depends on the model and input. Processing video can be slow on CPU. The [examples directory](assets/examples/README.txt) explains where to put your own samples.
+
+## Author and license
+
+Ahmed Ibrahim ([ahmedsyntax](https://ahmedsyntax.com/)). See [LICENSE](LICENSE) for the project’s MIT license and original notice. [Ko-fi](https://ko-fi.com/ahmedsyntax)
